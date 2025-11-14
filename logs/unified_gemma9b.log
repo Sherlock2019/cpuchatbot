@@ -1,0 +1,14 @@
+🔍 Checking Ollama status...
+✅ Ollama already running.
+✅ Model gemma2:9b already available.
+⚠️  Killing existing process on port 9091 (4258
+4261)
+⚠️  Killing existing process on port 9062 (4417)
+⚙️  Starting FastAPI backend on port 9091 ...
+💬 Starting Streamlit UI on port 9062 ...
+✅ All components started successfully!
+   • Ollama → port 11434
+   • Backend → http://localhost:9091
+   • UI → http://localhost:9062
+🪶 Logs: ./logs/{ollama.log,backend.log,ui.log}
+start.sh: line 83:  4811 Killed                  nohup uvicorn backend:app --host 0.0.0.0 --port $BACKEND_PORT --reload > "$LOG_DIR/backend.log" 2>&1
